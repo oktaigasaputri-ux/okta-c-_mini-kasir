@@ -1,0 +1,50 @@
+#include <iostream>
+using namespace std;
+
+int totalHarga(int makanan, int minuman) {
+    return makanan + minuman;
+}
+
+int main() {
+    int makanan, minuman, total;
+
+    cout << "=== MINI KASIR ===" << endl;
+    cout << "1. Pecel = 10000" << endl;
+    cout << "Pilih makanan: ";
+    cin >> makanan;
+
+    cout << endl;
+    cout << "1. Teh = 3000" << endl;
+    cout << "2. Kopi = 5000" << endl;
+    cout << "Pilih minuman: ";
+    cin >> minuman;
+
+    int hargaMakan = 0;
+    int hargaMinum = 0;
+
+    if (makanan == 1) {
+        hargaMakan = 10000;
+    } else {
+        cout << "Menu makanan salah!";
+        return 0;
+    }
+
+    if (minuman == 1) {
+        hargaMinum = 3000;
+    } else if (minuman == 2) {
+        hargaMinum = 5000;
+    } else {
+        cout << "Menu minuman salah!";
+        return 0;
+    }
+
+    total = totalHarga(hargaMakan, hargaMinum);
+
+    cout << endl;
+    cout << "=== STRUK ===" << endl;
+    cout << "Pecel : Rp" << hargaMakan << endl;
+    cout << "Minuman : Rp" << hargaMinum << endl;
+    cout << "Total : Rp" << total << endl;
+
+    return 0;
+}
